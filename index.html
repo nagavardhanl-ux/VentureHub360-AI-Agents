@@ -189,8 +189,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .point p{margin-top:8px;font-size:15px}
 
 /* 4. one interface */
-.iface{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;align-items:center}
-.iface .media{max-width:340px;margin:0 auto;width:100%}
+.iface{display:grid;grid-template-columns:1.2fr .8fr;gap:72px;align-items:center}
+.iface .media{width:100%}
 .feat{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:12px}
 .feat li{display:flex;align-items:center;gap:14px;font-weight:500;color:#e4e4e7}
 
@@ -469,8 +469,7 @@ footer{border-top:1px solid var(--line);padding:72px 0 32px;background:var(--bg-
 <section class="section">
   <div class="container iface">
     <figure class="media reveal">
-      <span class="mlabel">Virtual Assistant</span>
-      <video class="clip" src="assets/va_panel_6s.mp4" poster="assets/va_panel_6s_poster.webp" width="956" height="1316" autoplay muted loop playsinline preload="metadata" aria-label="The Virtual Assistant panel with its language selector, text input and voice button"></video>
+      <video class="clip" src="assets/va_walkthrough.mp4" poster="assets/va_walkthrough_poster.webp" width="1600" height="900" autoplay muted loop playsinline controls controlslist="nofullscreen nodownload" disablepictureinpicture data-no-fullscreen preload="metadata" aria-label="Virtual Assistant walkthrough: ask in plain words, get counts and lists on request, and type or talk in any language"></video>
     </figure>
     <div class="reveal d1">
       <p class="eyebrow">ONE INTERFACE</p>
@@ -553,18 +552,9 @@ footer{border-top:1px solid var(--line);padding:72px 0 32px;background:var(--bg-
       </ul>
       <div class="btn-row"><a class="btn btn-primary" href="#caza">Explore Caza →</a></div>
     </div>
-    <div class="spot-media strip reveal">
-      <figure class="media big light">
-        <span class="mlabel">Lead results</span>
-        <video class="clip" src="assets/caza_leads_pan_8s.mp4" poster="assets/caza_leads_pan_8s_poster.webp" width="1600" height="1138" autoplay muted loop playsinline preload="metadata" aria-label="Caza lead results table with verified and qualified leads. Personal details are blurred."></video>
-      </figure>
-      <figure class="media light">
-        <span class="mlabel">Lead generation setup</span>
-        <img src="assets/caza_setup.png" width="1600" height="1275" loading="lazy" alt="Caza lead generation setup with ideal customer profile fields and Auto-Generate ICP">
-      </figure>
-      <figure class="media light">
-        <span class="mlabel">Buying signals</span>
-        <img src="assets/caza_signals.png" width="1400" height="766" loading="lazy" alt="Caza buying signal cards: activity and trigger event, buying intent, technographic and engagement">
+    <div class="spot-media reveal">
+      <figure class="media">
+        <video class="clip" src="assets/caza_walkthrough.mp4" poster="assets/caza_walkthrough_poster.webp" width="1600" height="900" autoplay muted loop playsinline controls controlslist="nofullscreen nodownload" disablepictureinpicture data-no-fullscreen preload="metadata" aria-label="Caza walkthrough: set who you sell to, get the ideal customer profile, see buying signals and matched decision makers, then save leads to the CRM inside Caza. Personal details are blurred."></video>
       </figure>
     </div>
   </div>
