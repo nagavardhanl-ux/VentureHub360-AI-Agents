@@ -532,7 +532,7 @@ footer{border-top:1px solid var(--line);padding:72px 0 32px;background:var(--bg-
       </div>
       <div class="spot-media reveal d1">
         <figure class="media">
-          <video class="clip" src="assets/spa_walkthrough.mp4" poster="assets/spa_walkthrough_poster.webp" width="1600" height="900" autoplay muted loop playsinline controls preload="metadata" aria-label="Startup Pitch Analyser walkthrough: pick an investor mode, upload your deck, pitch live to an AI investor, then review the evaluation report and founder dashboard"></video>
+          <video class="clip" src="assets/spa_walkthrough.mp4" poster="assets/spa_walkthrough_poster.webp" width="1600" height="900" autoplay muted loop playsinline controls controlslist="nofullscreen nodownload" disablepictureinpicture data-no-fullscreen preload="metadata" aria-label="Startup Pitch Analyser walkthrough: pick an investor mode, upload your deck, pitch live to an AI investor, then review the evaluation report and founder dashboard"></video>
         </figure>
       </div>
     </div>
@@ -731,6 +731,19 @@ footer{border-top:1px solid var(--line);padding:72px 0 32px;background:var(--bg-
       i.allowFullscreen = true;
       f.replaceChildren(i);
       i.focus();
+    });
+  });
+  // Section videos stay inline: no full screen (Chromium hides the button via controlslist; this catches double-click, Firefox and iOS)
+  document.querySelectorAll('video[data-no-fullscreen]').forEach(function(v){
+    v.addEventListener('dblclick', function(e){ e.preventDefault(); });
+    v.addEventListener('webkitbeginfullscreen', function(){ if (v.webkitExitFullscreen) v.webkitExitFullscreen(); });
+  });
+  ['fullscreenchange','webkitfullscreenchange'].forEach(function(ev){
+    document.addEventListener(ev, function(){
+      var el = document.fullscreenElement || document.webkitFullscreenElement;
+      if (el && el.matches && el.matches('video[data-no-fullscreen]')) {
+        (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+      }
     });
   });
   var clips = document.querySelectorAll('video.clip');
