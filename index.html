@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VentureHub360 | Your AI Business Team for Startups and Small Businesses</title>
+<meta name="description" content="VentureHub360 brings specialised AI agents together as one connected business team, starting with Startup Pitch Analyser for fundraising and Caza for finding customers.">
+<meta name="theme-color" content="#02040A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VentureHub360">
+<meta property="og:title" content="VentureHub360 | Your AI Business Team for Startups and Small Businesses">
+<meta property="og:description" content="VentureHub360 brings specialised AI agents together as one connected business team, starting with Startup Pitch Analyser for fundraising and Caza for finding customers.">
+<meta property="og:image" content="https://www.venturehub360.com/logo.png">
+<meta property="og:url" content="https://www.venturehub360.com/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="VentureHub360 | Your AI Business Team for Startups and Small Businesses">
+<meta name="twitter:description" content="VentureHub360 brings specialised AI agents together as one connected business team, starting with Startup Pitch Analyser for fundraising and Caza for finding customers.">
+<meta name="twitter:image" content="https://www.venturehub360.com/logo.png">
+<link rel="icon" href="assets/logo.png">
+
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;900&display=swap">
+<link rel="preconnect" href="https://i.ytimg.com">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "VentureHub360",
+  "url": "https://www.venturehub360.com/",
+  "logo": "https://www.venturehub360.com/logo.png",
+  "description": "VentureHub360 brings specialised AI agents together as one connected business team, starting with Startup Pitch Analyser for fundraising and Caza for finding customers.",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What is VentureHub360?", "acceptedAnswer": {"@type": "Answer", "text": "VentureHub360 is your AI business team. It brings specialised AI agents together as one connected team that shares business context and works through one multilingual Virtual Assistant."}},
+    {"@type": "Question", "name": "Who is it for?", "acceptedAnswer": {"@type": "Answer", "text": "Startups and small businesses that have to raise capital, find customers and run the business without the teams, expertise or budgets of larger companies."}},
+    {"@type": "Question", "name": "What can I use today?", "acceptedAnswer": {"@type": "Answer", "text": "Two ready-to-use capabilities: Startup Pitch Analyser for fundraising and Caza for finding customers. More capabilities across marketing, finance, HR, sales and operations are on the way."}},
+    {"@type": "Question", "name": "How is this different from using separate AI tools?", "acceptedAnswer": {"@type": "Answer", "text": "The agents share business context, collaborate across functions and are coordinated through one Virtual Assistant, with one dashboard for insights, progress and alerts. There is no need to manage individual tools or switch between platforms."}},
+    {"@type": "Question", "name": "How do I talk to my AI team?", "acceptedAnswer": {"@type": "Answer", "text": "Through one voice or text interface. The Virtual Assistant is multilingual."}},
+    {"@type": "Question", "name": "Do I need technical skills?", "acceptedAnswer": {"@type": "Answer", "text": "No. The capabilities are ready to use, with nothing to build or set up yourself."}}
+  ]
+}
+</script>
+
+<style>
+:root{
+  --bg:#08090D; --bg-deep:#02040A; --line:rgba(255,255,255,.08);
+  --text:#F9FAFB; --muted:#A1A1AA; --violet:#8C5AF2; --violet-hover:#7444E0; --violet-hi:#AD89F5; --indigo:#635AD9; --orange:#F5820A;
+  --card-bg:rgba(10,12,20,.6); --card-border:rgba(110,91,224,.3); --card-border-strong:rgba(110,91,224,.6);
+  --grad:linear-gradient(135deg,#AD89F5,#C775F0);
+  --head:"General Sans",system-ui,sans-serif; --body:"Inter",ui-sans-serif,system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,svg,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:600;color:#fff;margin:0}
+h1{font-size:52px;line-height:1.1;letter-spacing:-1.3px}
+h2{font-size:36px;line-height:1.15;letter-spacing:-.8px}
+h3{font-size:19px;line-height:1.3;letter-spacing:-.2px}
+p{margin:0;color:var(--muted)}
+.container{width:100%;max-width:1200px;margin:0 auto;padding:0 24px;position:relative}
+.eyebrow{font:600 12.5px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--violet-hi);margin-bottom:16px}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:18px;margin-top:20px;max-width:580px}
+.sec-head{max-width:760px}
+.center{text-align:center;margin-left:auto;margin-right:auto}
+
+/* sections: alternating backgrounds, grid texture, hairline dividers */
+.section{position:relative;padding:112px 0;background:var(--bg)}
+.section.deep{background:var(--bg-deep)}
+.section::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(24,27,37,.2) 1px,transparent 1px),linear-gradient(90deg,rgba(24,27,37,.2) 1px,transparent 1px);
+  background-size:50px 50px;
+  -webkit-mask-image:linear-gradient(to bottom,#000,transparent 85%);mask-image:linear-gradient(to bottom,#000,transparent 85%)}
+.section+.section::after{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,.2),transparent)}
+
+/* icons */
+.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ic-fill{fill:currentColor;stroke:none}
+
+/* buttons (live site: 12px radius, 11px / 900 / uppercase / 1.1px) */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:14px 32px;border-radius:12px;font:900 11px/1.2 var(--body);letter-spacing:1.1px;text-transform:uppercase;white-space:nowrap;border:1px solid transparent;cursor:pointer;transition:background .2s,border-color .2s}
+.btn-primary{background:var(--violet);color:#fff}
+.btn-primary:hover{background:var(--violet-hover)}
+.btn-secondary{background:transparent;color:#fff;border-color:rgba(255,255,255,.15)}
+.btn-secondary:hover{border-color:rgba(255,255,255,.4);background:rgba(255,255,255,.06)}
+.btn-sm{min-height:40px;padding:11px 18px}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--violet-hi);outline-offset:3px;border-radius:12px}
+
+/* small pill (live site "FOR FOUNDERS") */
+.tagpill{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);color:rgba(255,255,255,.7);font:900 11px/1.4 var(--body);letter-spacing:.9px;text-transform:uppercase;white-space:nowrap}
+
+/* cards */
+.card{background:var(--card-bg);border:1px solid var(--card-border);border-radius:32px;backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);box-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1)}
+.card.featured{border-color:var(--card-border-strong);background:rgba(10,12,20,.8)}
+
+/* media frames: real screens only */
+.media{position:relative;margin:0;border-radius:20px;overflow:hidden;border:1px solid var(--card-border);background:#0a0c14;box-shadow:0 24px 60px -24px rgba(0,0,0,.7)}
+.media video,.media img{width:100%;height:auto}
+.media.light{background:#fff}
+.yt{aspect-ratio:16/9}
+.yt-play{display:block;position:relative;width:100%;height:100%;padding:0;border:0;background:#000;cursor:pointer}
+.yt-play img{width:100%;height:100%;object-fit:cover;transition:opacity .25s}
+.yt-play:hover img{opacity:.85}
+.yt-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:#8C5AF2;color:#fff;box-shadow:0 10px 30px -8px rgba(0,0,0,.6);transition:transform .2s,background .2s}
+.yt-play:hover .yt-btn{background:#7444E0;transform:translate(-50%,-50%) scale(1.06)}
+.yt-play:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+.yt iframe{display:block;width:100%;height:100%;border:0}
+.mlabel{position:absolute;top:12px;left:12px;z-index:1;padding:5px 11px;border-radius:999px;background:rgba(2,4,10,.85);border:1px solid rgba(255,255,255,.14);color:#e4e4e7;font:600 11px/1.3 var(--body);letter-spacing:.02em}
+
+/* reveal */
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.js .reveal.in{opacity:1;transform:none}
+.js .reveal.d1{transition-delay:.1s}.js .reveal.d2{transition-delay:.2s}
+
+/* header */
+.site-header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.site-header.scrolled{background:rgba(2,4,10,.8);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:24px}
+.brand img{height:36px;width:auto}
+.nav-links{display:flex;gap:28px}
+.nav-links a{font-size:14.5px;color:#d4d4d8;transition:color .2s}
+.nav-links a:hover{color:#fff}
+.nav-cta{display:flex;align-items:center;gap:10px}
+.menu-toggle{display:none;width:42px;height:42px;border-radius:12px;border:1px solid rgba(255,255,255,.15);background:transparent;cursor:pointer;position:relative}
+.menu-toggle span{position:absolute;left:12px;right:12px;height:1.5px;background:#fff;transition:transform .25s,opacity .25s}
+.menu-toggle span:nth-child(1){top:14px}.menu-toggle span:nth-child(2){top:20px}.menu-toggle span:nth-child(3){top:26px}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.mobile-menu{background:rgba(2,4,10,.97);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.mobile-menu nav{display:flex;flex-direction:column;padding:12px 24px 24px}
+.mobile-menu a:not(.btn){padding:14px 0;border-bottom:1px solid var(--line);color:#e4e4e7}
+.mobile-menu .btn{margin-top:18px}
+
+/* 1. hero */
+.hero{position:relative;padding:150px 0 104px;background:var(--bg-deep);overflow:hidden}
+.hero-bg{position:absolute;inset:0;pointer-events:none}
+.hero-bg img{width:100%;height:100%;object-fit:cover;opacity:.5;mix-blend-mode:screen}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(#02040A 0%,rgba(2,4,10,.5) 45%,#02040A 100%),linear-gradient(90deg,rgba(2,4,10,.85),rgba(2,4,10,.15) 60%)}
+.hero-grid{display:grid;grid-template-columns:1fr 1.08fr;gap:56px;align-items:center}
+.hero-note{margin-top:26px;font-size:13.5px;color:#a1a1aa}
+.hero .media{border-color:var(--card-border-strong)}
+
+/* 2. problem */
+.split{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
+.jobs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none;margin:0;padding:0}
+.job{padding:26px 20px;border-radius:24px;display:flex;flex-direction:column;gap:14px;font:600 16px/1.3 var(--head);color:#fff}
+.ibox{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(140,90,242,.14);border:1px solid rgba(140,90,242,.3);color:var(--violet-hi);flex:none}
+
+/* 3. team hub */
+.intro-pair{display:grid;gap:14px;margin-top:20px}
+.intro-pair p{font-size:17px}
+.connect{position:relative}
+.connect>svg.links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.ln{fill:none;stroke:rgba(99,90,217,.55);stroke-width:1}
+.ln.dashed{stroke:rgba(255,255,255,.16);stroke-dasharray:4 5}
+.ln.soft{stroke:rgba(99,90,217,.35)}
+.pulse{fill:#C4A7FA}
+.hub{display:grid;grid-template-columns:repeat(5,1fr);gap:34px 16px;max-width:1000px;margin:56px auto 0;align-items:center}
+.node{z-index:1;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;padding:16px 12px;border-radius:20px;background:var(--bg-deep);border:1px dashed rgba(255,255,255,.2);font:600 14.5px/1.25 var(--head);color:rgba(255,255,255,.6)}
+.node.live{background:#120f24;border:1px solid var(--card-border-strong);color:#fff}
+.node .ic{width:22px;height:22px;color:var(--violet-hi)}
+.node.faded .ic{color:#8b8b95}
+.node .tagpill{font-size:11px;padding:3px 9px;color:#fdba74;border-color:rgba(245,130,10,.35);background:rgba(245,130,10,.08)}
+.hubnode{z-index:1;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;font:600 15px/1.2 var(--head);color:#fff}
+.orb{width:96px;height:96px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#8C5AF2,#635AD9);border:6px solid #1a1430}
+.orb .ic{width:36px;height:36px;color:#fff}
+.hub .va{grid-area:2/3;justify-self:center}
+.h-pitch{grid-area:1/2}.h-caza{grid-area:1/4}.h-mkt{grid-area:2/1}.h-ops{grid-area:2/5}.h-fin{grid-area:3/2}.h-hr{grid-area:3/4}
+.basebar{grid-area:4/1/5/6;z-index:1;display:flex;align-items:center;justify-content:center;gap:12px;padding:18px;border-radius:20px;background:linear-gradient(90deg,#0d0f1c,#191433,#0d0f1c);border:1px solid var(--card-border);font:600 15px/1.3 var(--head);color:#fff;text-align:center}
+.basebar .ic{color:var(--violet-hi)}
+.points{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:64px}
+.point{padding:30px}
+.num{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;font:600 15px/1 var(--head);color:#fff;background:rgba(140,90,242,.18);border:1px solid rgba(140,90,242,.4);margin-bottom:18px}
+.point p{margin-top:8px;font-size:15px}
+
+/* 4. one interface */
+.iface{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;align-items:center}
+.iface .media{max-width:340px;margin:0 auto;width:100%}
+.feat{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:12px}
+.feat li{display:flex;align-items:center;gap:14px;font-weight:500;color:#e4e4e7}
+
+/* 5. one dashboard */
+.duo{display:grid;grid-template-columns:.82fr 1.18fr;gap:24px;margin-top:52px;align-items:start}
+
+/* 6/7. product spotlights */
+.spot{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:center}
+.spot-head{margin-bottom:64px}
+.spot.rev .spot-media{order:-1}
+.spot h3{font-size:32px;line-height:1.15;letter-spacing:-.6px;margin-top:18px}
+.spot .line{font-size:17px;margin-top:14px}
+.ticks{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px}
+.ticks li{display:flex;gap:12px;align-items:flex-start;color:#d4d4d8;font-size:15.5px;line-height:1.55}
+.ticks .ic{width:20px;height:20px;padding:3px;border-radius:50%;background:rgba(140,90,242,.2);color:var(--violet-hi);stroke-width:3;margin-top:2px}
+.strip{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.strip .big{grid-column:1/-1}
+
+/* 8. roadmap */
+.roadmap{display:flex;gap:40px;margin-top:64px;align-items:flex-start}
+.rm-group{min-width:0}
+.rm-group.soon{flex:1}
+.rm-label{display:flex;align-items:center;gap:8px;font:600 12.5px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:#fff;margin-bottom:22px}
+.rm-label .dot{width:8px;height:8px;border-radius:50%;background:var(--orange)}
+.soon .rm-label{color:#a1a1aa}
+.rm-cards{position:relative;display:flex;gap:14px;padding-top:34px}
+.rm-cards::before{content:"";position:absolute;top:10px;left:0;right:0;height:2px;background:linear-gradient(90deg,#635AD9,#AD89F5)}
+.soon .rm-cards::before{left:-40px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.22) 0 6px,transparent 6px 12px)}
+.rm-card{position:relative;padding:20px;border-radius:24px;display:flex;flex-direction:column;gap:10px}
+.rm-card::before{content:"";position:absolute;top:-30px;left:24px;width:12px;height:12px;border-radius:50%;background:var(--violet);box-shadow:0 0 0 4px rgba(140,90,242,.2)}
+.rm-card .ic{width:22px;height:22px;color:var(--violet-hi)}
+.rm-card b{font:600 16px/1.25 var(--head);color:#fff}
+.rm-card small{font-size:13px;color:var(--muted)}
+.live .rm-card{flex:0 0 214px}
+.soon .rm-card{flex:1 1 0;min-width:0;border:1px dashed rgba(255,255,255,.2);background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none}
+.soon .rm-card::before{background:var(--bg);border:2px dashed rgba(255,255,255,.3);box-shadow:none}
+.soon .rm-card .ic{color:#8b8b95}
+.soon .rm-card b{color:rgba(255,255,255,.65)}
+.soon .rm-card .tagpill{align-self:flex-start;font-size:11px}
+
+/* 9. recognition */
+.section.recog{padding:64px 0}
+.recog .eyebrow{text-align:center;margin-bottom:28px}
+.logos{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.logo-tile{width:220px;height:96px;border-radius:20px;background:#f4f4f5;display:grid;place-items:center;padding:16px 24px;border:1px solid var(--card-border)}
+.logo-tile img{max-height:58px;width:auto;object-fit:contain;filter:grayscale(1);opacity:.85;transition:filter .3s,opacity .3s}
+.logo-tile:hover img{filter:none;opacity:1}
+.logo-tile.ms{background:#002B51;padding:8px}
+.logo-tile.ms img{max-height:80px}
+
+/* 10. faq */
+.faqs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:48px;align-items:start}
+.faq-col{display:grid;gap:16px}
+details.card{border-radius:24px}
+details[open]{border-color:var(--card-border-strong)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 24px;font:600 17px/1.35 var(--head);color:#fff}
+summary::-webkit-details-marker{display:none}
+.plus{width:28px;height:28px;border-radius:50%;flex:none;display:grid;place-items:center;border:1px solid rgba(255,255,255,.15);color:var(--violet-hi);transition:transform .25s}
+.plus .ic{width:14px;height:14px;stroke-width:2.2}
+details[open] .plus{transform:rotate(45deg)}
+details p{padding:0 24px 24px;font-size:15.5px}
+
+/* 11. final cta */
+.cta{text-align:center;overflow:hidden}
+.cta .halo{position:absolute;left:50%;top:50%;width:900px;height:900px;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(140,90,242,.32),rgba(140,90,242,.08) 40%,transparent 65%);pointer-events:none}
+.cta .statement{margin:22px auto 0;max-width:760px;font:500 21px/1.45 var(--head);color:#e4e4e7}
+.cta p.sub{margin:14px auto 0;font-size:17px}
+.cta .btn-row{justify-content:center}
+
+/* modal */
+dialog.player{padding:0;border:1px solid var(--card-border-strong);border-radius:20px;background:#000;width:min(960px,92vw);max-height:90vh;overflow:hidden}
+dialog.player::backdrop{background:rgba(2,4,10,.85);backdrop-filter:blur(6px)}
+dialog.player video{width:100%;height:auto;max-height:84vh;background:#000}
+.close{position:absolute;top:10px;right:10px;z-index:2;width:40px;height:40px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:rgba(2,4,10,.8);color:#fff;cursor:pointer;display:grid;place-items:center}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:72px 0 32px;background:var(--bg-deep)}
+.foot{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}
+.foot-tag{margin-top:16px;font-size:15px}
+.social{display:flex;gap:10px;margin-top:22px}
+.social a{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;border:1px solid var(--card-border);color:#d4d4d8;transition:border-color .2s,color .2s}
+.social a:hover{border-color:var(--card-border-strong);color:#fff}
+.social .ic{width:16px;height:16px}
+.fcol-title{font:600 13px/1 var(--body);letter-spacing:.1em;text-transform:uppercase;color:#fff;margin-bottom:18px}
+.fcol ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.fcol a{font-size:15px;color:var(--muted);transition:color .2s}
+.fcol a:hover{color:#fff}
+.foot-bottom{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);font-size:14px;color:#a1a1aa}
+
+/* responsive */
+@media (max-width:1180px){
+  .roadmap{flex-direction:column;gap:28px;max-width:640px}
+  .rm-group{width:100%}
+  .rm-cards{flex-direction:column;padding-top:0;padding-left:38px}
+  .rm-cards::before{top:0;bottom:0;left:10px;right:auto;width:2px;height:auto;background:linear-gradient(180deg,#635AD9,#AD89F5)}
+  .soon .rm-cards::before{top:-28px;left:10px;background:repeating-linear-gradient(180deg,rgba(255,255,255,.22) 0 6px,transparent 6px 12px)}
+  .rm-card{flex-direction:row;align-items:center;flex-wrap:wrap}
+  .live .rm-card,.soon .rm-card{flex:none}
+  .rm-card::before{top:50%;left:-33px;transform:translateY(-50%)}
+  .soon .rm-card .tagpill{margin-left:auto;align-self:center}
+  .rm-card small{flex-basis:100%;margin-left:32px;margin-top:-6px}
+}
+@media (max-width:1100px){
+  .nav-links{display:none}
+  .menu-toggle{display:block}
+}
+@media (max-width:960px){
+  .section{padding:88px 0}
+  .hero{padding:124px 0 80px}
+  .hero-grid,.split,.iface,.spot{grid-template-columns:1fr;gap:44px}
+  .spot.rev .spot-media{order:0}
+  .duo{grid-template-columns:1fr}
+  .foot{grid-template-columns:1fr 1fr 1fr}
+  .foot-brand{grid-column:1/-1}
+}
+@media (max-width:760px){
+  h1{font-size:36px;letter-spacing:-.8px}
+  h2{font-size:28px;letter-spacing:-.5px}
+  .spot h3{font-size:26px}
+  .lead,.intro-pair p{font-size:16.5px}
+  .cta .statement{font-size:18px}
+  .container{padding:0 20px}
+  .section{padding:72px 0}
+  .jobs{grid-template-columns:1fr 1fr;gap:12px}
+  .job{padding:20px 16px;border-radius:20px;font-size:15px}
+  .hub{grid-template-columns:1fr 1fr;gap:16px 14px;margin-top:44px}
+  .h-pitch{grid-area:1/1}.h-caza{grid-area:1/2}
+  .hub .va{grid-area:2/1/3/3;margin:18px 0}
+  .h-mkt{grid-area:3/1}.h-fin{grid-area:3/2}.h-hr{grid-area:4/1}.h-ops{grid-area:4/2}
+  .basebar{grid-area:5/1/6/3;margin-top:10px;font-size:14px}
+  .orb{width:80px;height:80px}
+  .points{grid-template-columns:1fr;gap:14px;margin-top:40px}
+  .faqs{grid-template-columns:1fr}
+  .strip{grid-template-columns:1fr}
+  .logo-tile{width:calc(50% - 8px);height:84px}
+  .card.point{border-radius:24px}
+}
+@media (max-width:600px){
+  .btn-row .btn{flex:1 1 100%}
+  .foot{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .nav-cta .btn{display:none}
+  .brand img{height:32px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.7 1.8 1.8.7-1.8.7L19 20l-.7-1.8-1.8-.7 1.8-.7z"/></symbol>
+  <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9.2c-.6-.8-1.7-1.2-3-1.2-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .9 3 2-1.3 2-3 2c-1.3 0-2.5-.5-3-1.3M12 6.5V8M12 16v1.5"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="i-mega" viewBox="0 0 24 24"><path d="M3 10v4a1 1 0 001 1h2l6 4V5L6 9H4a1 1 0 00-1 1z"/><path d="M16 9a4 4 0 010 6M19 6a8 8 0 010 12"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 21h18M6 17v-5M11 17V7M16 17v-8M21 17V4"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5"/><path d="M16 4.5a3.5 3.5 0 010 7M18 14.6c2.4.6 4 2.3 4 5.4"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.6 5.6 3.6 9s-1.1 6.5-3.6 9c-2.5-2.5-3.6-5.6-3.6-9S9.5 5.5 12 3z"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+  <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zM.2 8h4.6v14H.2zM8 8h4.4v1.9h.1c.6-1.2 2.1-2.4 4.4-2.4 4.7 0 5.6 3.1 5.6 7.1V22h-4.6v-6.6c0-1.6 0-3.6-2.2-3.6s-2.5 1.7-2.5 3.5V22H8z"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 00.5 6.2 31 31 0 000 12a31 31 0 00.5 5.8 3 3 0 002.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 002.1-2.1A31 31 0 0024 12a31 31 0 00-.5-5.8zM9.6 15.6V8.4l6.3 3.6z"/></symbol>
+</svg>
+
+<header class="site-header" id="top">
+  <div class="container nav">
+    <a class="brand" href="#top"><img src="assets/logo.png" alt="VentureHub360" width="49" height="36"></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#team">Your AI Team</a>
+      <a href="#pitch">Startup Pitch Analyser</a>
+      <a href="#caza">Caza</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#faqs">FAQs</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-primary btn-sm" href="https://prod.aiqod360.com/?registrationId=69d90b76f9673a3bff4435a1">Get Started →</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav aria-label="Mobile">
+      <a href="#team">Your AI Team</a>
+      <a href="#pitch">Startup Pitch Analyser</a>
+      <a href="#caza">Caza</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#faqs">FAQs</a>
+      <a class="btn btn-primary" href="https://prod.aiqod360.com/?registrationId=69d90b76f9673a3bff4435a1">Get Started →</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- 1. Hero -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"><img src="assets/hero-bg.png" alt=""></div>
+  <div class="container hero-grid">
+    <div class="reveal">
+      <p class="eyebrow">VENTUREHUB360</p>
+      <h1>Your <span class="grad">AI Business Team.</span></h1>
+      <p class="lead">Specialised AI agents that work together, understand your business and help startups and small businesses move forward.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://prod.aiqod360.com/?registrationId=69d90b76f9673a3bff4435a1">Analyse my pitch free →</a>
+        <a class="btn btn-secondary" href="#team">Meet the team →</a>
+      </div>    </div>
+    <figure class="media yt reveal d2" data-yt="fNqPLrtcYTA">
+      <button class="yt-play" type="button" aria-label="Play video: VentureHub360, AI agents for every business">
+        <img src="https://i.ytimg.com/vi/fNqPLrtcYTA/maxresdefault.jpg" alt="" width="1280" height="720" fetchpriority="high">
+        <span class="yt-btn" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+      </button>
+    </figure>
+  </div>
+</section>
+
+<!-- 2. The problem -->
+<section class="section">
+  <div class="container split">
+    <div class="reveal">
+      <p class="eyebrow">THE PROBLEM</p>
+      <h2>Small businesses are expected to <span class="grad">do everything.</span></h2>
+      <p class="lead">Startups and small businesses have to raise capital, find customers, manage sales and marketing, handle finance, recruit talent and run operations. Unlike larger enterprises, they do not have the teams, expertise or budgets to do it all.</p>
+    </div>
+    <ul class="jobs reveal d1">
+      <li class="card job"><span class="ibox"><svg class="ic"><use href="#i-coin"/></svg></span>Raise capital</li>
+      <li class="card job"><span class="ibox"><svg class="ic"><use href="#i-target"/></svg></span>Find customers</li>
+      <li class="card job"><span class="ibox"><svg class="ic"><use href="#i-mega"/></svg></span>Sales and marketing</li>
+      <li class="card job"><span class="ibox"><svg class="ic"><use href="#i-chart"/></svg></span>Finance</li>
+      <li class="card job"><span class="ibox"><svg class="ic"><use href="#i-users"/></svg></span>Recruit talent</li>
+      <li class="card job"><span class="ibox"><svg class="ic"><use href="#i-gear"/></svg></span>Run operations</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 3. One connected team -->
+<section class="section deep" id="team">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <p class="eyebrow">ONE CONNECTED TEAM</p>
+      <h2>Specialised agents that <span class="grad">work as one team.</span></h2>
+      <div class="intro-pair">
+        <p>AI already helps with everyday tasks like writing emails and creating content. Its real potential is giving smaller businesses an entire team of intelligent capabilities that work together.</p>
+        <p>VentureHub360 brings specialised AI agents together as one connected business ecosystem, not a collection of disconnected tools.</p>
+      </div>
+    </div>
+    <div class="connect hub reveal d1" data-hub="va" data-pulse role="img" aria-label="The Virtual Assistant at the centre, connected to Startup Pitch Analyser and Caza, which are live, and to Marketing, Finance, HR and Operations, which are on the way. All of them sit on shared business context and knowledge.">
+      <svg class="links" aria-hidden="true"></svg>
+      <div class="node live h-pitch" data-node="pitch"><svg class="ic"><use href="#i-trend"/></svg>Startup Pitch Analyser<span class="tagpill">Live</span></div>
+      <div class="node live h-caza" data-node="caza"><svg class="ic"><use href="#i-search"/></svg>Caza<span class="tagpill">Live</span></div>
+      <div class="node faded h-mkt" data-node="mkt" data-line="dashed"><svg class="ic"><use href="#i-mega"/></svg>Marketing</div>
+      <div class="hubnode va" data-node="va"><span class="orb"><svg class="ic"><use href="#i-spark"/></svg></span><span>Virtual Assistant</span></div>
+      <div class="node faded h-ops" data-node="ops" data-line="dashed"><svg class="ic"><use href="#i-gear"/></svg>Operations</div>
+      <div class="node faded h-fin" data-node="fin" data-line="dashed"><svg class="ic"><use href="#i-chart"/></svg>Finance</div>
+      <div class="node faded h-hr" data-node="hr" data-line="dashed"><svg class="ic"><use href="#i-users"/></svg>HR</div>
+      <div class="basebar" data-node="base" data-line="soft"><svg class="ic"><use href="#i-db"/></svg>Shared business context and knowledge</div>
+    </div>
+    <div class="points">
+      <div class="card point reveal"><div class="num">1</div><h3>Shared context.</h3><p>The agents share business context and knowledge, so each one starts with what the business already knows.</p></div>
+      <div class="card point reveal d1"><div class="num">2</div><h3>Work across functions.</h3><p>The agents collaborate across functions, so work moves from one area of the business to the next.</p></div>
+      <div class="card point reveal d2"><div class="num">3</div><h3>One assistant in charge.</h3><p>A common multilingual Virtual Assistant coordinates every agent's activity.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. One interface -->
+<section class="section">
+  <div class="container iface">
+    <figure class="media reveal">
+      <span class="mlabel">Virtual Assistant</span>
+      <video class="clip" src="assets/va_panel_6s.mp4" poster="assets/va_panel_6s_poster.webp" width="956" height="1316" autoplay muted loop playsinline preload="metadata" aria-label="The Virtual Assistant panel with its language selector, text input and voice button"></video>
+    </figure>
+    <div class="reveal d1">
+      <p class="eyebrow">ONE INTERFACE</p>
+      <h2>One voice or text interface for <span class="grad">the whole team.</span></h2>
+      <p class="lead">Businesses talk to their AI team through a single voice or text interface, without managing individual tools or switching between platforms. The Virtual Assistant is multilingual.</p>
+      <ul class="feat">
+        <li><span class="ibox"><svg class="ic"><use href="#i-mic"/></svg></span>Talk or type</li>
+        <li><span class="ibox"><svg class="ic"><use href="#i-globe"/></svg></span>Answers in the language you use</li>
+        <li><span class="ibox"><svg class="ic"><use href="#i-layers"/></svg></span>No switching between tools</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 5. One dashboard -->
+<section class="section deep">
+  <div class="container">
+    <div class="sec-head reveal">
+      <p class="eyebrow">ONE DASHBOARD</p>
+      <h2>Everything that needs attention, <span class="grad">in one view.</span></h2>
+      <p class="lead">A unified business dashboard brings together insights, progress and performance. A personalised activity list, recommendations and proactive alerts help founders stay on top of what needs attention.</p>
+    </div>
+    <div class="duo">
+      <figure class="media light reveal">
+        <span class="mlabel">Startup Pitch Analyser</span>
+        <img src="assets/spa_dashboard.png" width="794" height="780" loading="lazy" alt="Startup Pitch Analyser founder dashboard with the category breakdown and the Gap Closure Tracker">
+      </figure>
+      <figure class="media light reveal d1">
+        <span class="mlabel">Caza</span>
+        <img src="assets/caza_leads.png" width="1600" height="1138" loading="lazy" alt="Caza lead results table with verified and qualified tags, fit scores and Save to CRM actions. Names, emails and profile links are blurred.">
+      </figure>
+      <!-- activity / alerts / recommendations: add real recording here when available -->
+    </div>
+  </div>
+</section>
+
+<!-- 6. Startup Pitch Analyser -->
+<section class="section" id="pitch">
+  <div class="container">
+    <div class="sec-head center spot-head reveal">
+      <p class="eyebrow">LIVE TODAY</p>
+      <h2>The first members of <span class="grad">your AI team.</span></h2>
+      <p class="lead center">We are starting with two ready-to-use capabilities.</p>
+    </div>
+    <div class="spot">
+      <div class="reveal">
+        <span class="tagpill">Fundraising</span>
+        <h3>Startup Pitch Analyser</h3>
+        <p class="line">Simulates investor interactions and helps founders strengthen their fundraising pitches.</p>
+        <ul class="ticks">
+          <li><svg class="ic"><use href="#i-check"/></svg>A live pitch session with an AI investor that asks questions based on the pitch and the deck</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Practise in investor program modes such as Y Combinator, a16z, Shark Tank and Antler</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>A full evaluation report with scores, gaps to fix and the full session recording</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://prod.aiqod360.com/?registrationId=69d90b76f9673a3bff4435a1">Analyse my pitch free →</a>
+          <button class="btn btn-secondary" type="button" data-open-player>Watch the video →</button>
+        </div>
+      </div>
+      <div class="spot-media strip reveal d1">
+        <figure class="media big">
+          <span class="mlabel">AI investor follows the slides</span>
+          <video class="clip" src="assets/spa_follows_slides_6s.mp4" poster="assets/spa_follows_slides_6s_poster.webp" width="1600" height="1000" autoplay muted loop playsinline preload="metadata" aria-label="The AI investor asks a follow-up question built from the founder's slides"></video>
+        </figure>
+        <figure class="media light">
+          <span class="mlabel">Pitch modes</span>
+          <video class="clip" src="assets/spa_modes_5s.mp4" poster="assets/spa_modes_5s_poster.webp" width="1200" height="524" autoplay muted loop playsinline preload="metadata" aria-label="Choosing a pitch mode such as Y Combinator, Antler, A16Z, TechStars or SharkTank"></video>
+        </figure>
+        <figure class="media light">
+          <span class="mlabel">Evaluation report</span>
+          <img src="assets/spa_report_score.png" width="988" height="312" loading="lazy" alt="Evaluation report score card with the final score and verdict">
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Caza -->
+<section class="section deep" id="caza">
+  <div class="container spot rev">
+    <div class="reveal d1">
+      <span class="tagpill">Sales</span>
+      <h3>Caza</h3>
+      <p class="line">Identifies ideal customers, finds decision makers and uncovers buying opportunities.</p>
+      <ul class="ticks">
+        <li><svg class="ic"><use href="#i-check"/></svg>Writes the ideal customer profile from what you sell, who it helps and why it is different</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Finds the decision makers who fit it today and checks every email</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Matches each lead to the buying signals that matter, like new funding or a new leader</li>
+      </ul>
+      <div class="btn-row"><a class="btn btn-primary" href="#caza">Explore Caza →</a></div>
+    </div>
+    <div class="spot-media strip reveal">
+      <figure class="media big light">
+        <span class="mlabel">Lead results</span>
+        <video class="clip" src="assets/caza_leads_pan_8s.mp4" poster="assets/caza_leads_pan_8s_poster.webp" width="1600" height="1138" autoplay muted loop playsinline preload="metadata" aria-label="Caza lead results table with verified and qualified leads. Personal details are blurred."></video>
+      </figure>
+      <figure class="media light">
+        <span class="mlabel">Lead generation setup</span>
+        <img src="assets/caza_setup.png" width="1600" height="1275" loading="lazy" alt="Caza lead generation setup with ideal customer profile fields and Auto-Generate ICP">
+      </figure>
+      <figure class="media light">
+        <span class="mlabel">Buying signals</span>
+        <img src="assets/caza_signals.png" width="1400" height="766" loading="lazy" alt="Caza buying signal cards: activity and trigger event, buying intent, technographic and engagement">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 8. The growing team -->
+<section class="section" id="roadmap">
+  <div class="container">
+    <div class="sec-head reveal">
+      <p class="eyebrow">THE GROWING TEAM</p>
+      <h2>More team members are <span class="grad">on the way.</span></h2>
+      <p class="lead">Startup Pitch Analyser and Caza are the first members of a growing AI business team, with more capabilities across marketing, finance, HR, sales and operations on the way.</p>
+    </div>
+    <div class="roadmap">
+      <div class="rm-group live reveal">
+        <div class="rm-label"><span class="dot"></span>Live now</div>
+        <div class="rm-cards">
+          <div class="card featured rm-card"><svg class="ic"><use href="#i-trend"/></svg><b>Startup Pitch Analyser</b><small>Fundraising</small></div>
+          <div class="card featured rm-card"><svg class="ic"><use href="#i-search"/></svg><b>Caza</b><small>Sales</small></div>
+        </div>
+      </div>
+      <div class="rm-group soon reveal d2">
+        <div class="rm-label">On the way</div>
+        <div class="rm-cards">
+          <div class="card rm-card"><svg class="ic"><use href="#i-mega"/></svg><b>Marketing</b><span class="tagpill">On the way</span></div>
+          <div class="card rm-card"><svg class="ic"><use href="#i-chart"/></svg><b>Finance</b><span class="tagpill">On the way</span></div>
+          <div class="card rm-card"><svg class="ic"><use href="#i-users"/></svg><b>HR</b><span class="tagpill">On the way</span></div>
+          <div class="card rm-card"><svg class="ic"><use href="#i-target"/></svg><b>Sales</b><span class="tagpill">On the way</span></div>
+          <div class="card rm-card"><svg class="ic"><use href="#i-gear"/></svg><b>Operations</b><span class="tagpill">On the way</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Recognition -->
+<section class="section deep recog" aria-label="Recognised by">
+  <div class="container reveal">
+    <p class="eyebrow">RECOGNISED BY</p>
+    <div class="logos">
+      <div class="logo-tile"><img src="assets/rec_nvidia.png" width="501" height="217" loading="lazy" alt="NVIDIA Inception Program"></div>
+      <div class="logo-tile"><img src="assets/rec_kpmg.png" width="491" height="198" loading="lazy" alt="KPMG"></div>
+      <div class="logo-tile ms"><img src="assets/rec_morganstanley.jpg" width="512" height="512" loading="lazy" alt="Morgan Stanley"></div>
+      <!-- fourth logo slot: Amazon, pending logo file -->
+    </div>
+  </div>
+</section>
+
+<!-- 10. FAQs -->
+<section class="section" id="faqs">
+  <div class="container">
+    <div class="sec-head reveal">
+      <p class="eyebrow">FAQS</p>
+      <h2>Questions founders ask before they start.</h2>
+    </div>
+    <div class="faqs reveal d1">
+      <div class="faq-col">
+        <details class="card"><summary>What is VentureHub360?<span class="plus"><svg class="ic"><use href="#i-plus"/></svg></span></summary><p>VentureHub360 is your AI business team. It brings specialised AI agents together as one connected team that shares business context and works through one multilingual Virtual Assistant.</p></details>
+        <details class="card"><summary>Who is it for?<span class="plus"><svg class="ic"><use href="#i-plus"/></svg></span></summary><p>Startups and small businesses that have to raise capital, find customers and run the business without the teams, expertise or budgets of larger companies.</p></details>
+        <details class="card"><summary>What can I use today?<span class="plus"><svg class="ic"><use href="#i-plus"/></svg></span></summary><p>Two ready-to-use capabilities: Startup Pitch Analyser for fundraising and Caza for finding customers. More capabilities across marketing, finance, HR, sales and operations are on the way.</p></details>
+      </div>
+      <div class="faq-col">
+        <details class="card"><summary>How is this different from using separate AI tools?<span class="plus"><svg class="ic"><use href="#i-plus"/></svg></span></summary><p>The agents share business context, collaborate across functions and are coordinated through one Virtual Assistant, with one dashboard for insights, progress and alerts. There is no need to manage individual tools or switch between platforms.</p></details>
+        <details class="card"><summary>How do I talk to my AI team?<span class="plus"><svg class="ic"><use href="#i-plus"/></svg></span></summary><p>Through one voice or text interface. The Virtual Assistant is multilingual.</p></details>
+        <details class="card"><summary>Do I need technical skills?<span class="plus"><svg class="ic"><use href="#i-plus"/></svg></span></summary><p>No. The capabilities are ready to use, with nothing to build or set up yourself.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 11. Final CTA -->
+<section class="section deep cta">
+  <div class="halo" aria-hidden="true"></div>
+  <div class="container reveal">
+    <h2>Start building your <span class="grad">AI business team.</span></h2>
+    <p class="statement">The collective capabilities of an intelligent business team, without the cost and complexity of building one.</p>
+    <p class="sub">Begin with your pitch today. Add new team members as they arrive.</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="https://prod.aiqod360.com/?registrationId=69d90b76f9673a3bff4435a1">Analyse my pitch free →</a>
+      <a class="btn btn-secondary" href="#caza">Explore Caza →</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<dialog class="player" id="player" aria-label="Startup Pitch Analyser video">
+  <button class="close" type="button" data-close-player aria-label="Close video"><svg class="ic"><use href="#i-x"/></svg></button>
+  <video id="playerVideo" controls playsinline preload="none" poster="assets/spa_video_poster.webp" width="1920" height="1080"></video>
+</dialog>
+
+<footer>
+  <div class="container">
+    <div class="foot">
+      <div class="foot-brand">
+        <a class="brand" href="#top"><img src="assets/logo.png" alt="VentureHub360" width="49" height="36" loading="lazy"></a>
+        <p class="foot-tag">Your AI Business Team.</p>
+        <div class="social">
+          <a href="#" aria-label="VentureHub360 on LinkedIn" target="_blank" rel="noopener"><svg class="ic ic-fill"><use href="#i-linkedin"/></svg></a>
+          <a href="#" aria-label="VentureHub360 on YouTube" target="_blank" rel="noopener"><svg class="ic ic-fill"><use href="#i-youtube"/></svg></a>
+        </div>
+      </div>
+      <div class="fcol">
+        <p class="fcol-title">Team</p>
+        <ul><li><a href="#pitch">Startup Pitch Analyser</a></li><li><a href="#caza">Caza</a></li><li><a href="#roadmap">Roadmap</a></li></ul>
+      </div>
+      <div class="fcol">
+        <p class="fcol-title">Company</p>
+        <ul><li><a href="https://www.venturehub360.com/about">About</a></li><li><a href="https://www.venturehub360.com/leadership">Leadership</a></li><li><a href="https://www.venturehub360.com/contact-us">Contact</a></li></ul>
+      </div>
+      <div class="fcol">
+        <p class="fcol-title">Legal</p>
+        <ul><li><a href="https://www.venturehub360.com/privacy-policy">Privacy Policy</a></li><li><a href="https://www.venturehub360.com/terms-of-service">Terms of Service</a></li></ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 VentureHub360</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root = document.documentElement;
+  root.classList.add('js');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* header */
+  var header = document.querySelector('.site-header');
+  function onScroll(){ header.classList.toggle('scrolled', window.scrollY > 12); }
+  onScroll();
+  window.addEventListener('scroll', onScroll, {passive:true});
+
+  /* mobile menu */
+  var toggle = document.querySelector('.menu-toggle');
+  var menu = document.getElementById('mobile-menu');
+  function setMenu(open){
+    toggle.setAttribute('aria-expanded', open);
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    menu.hidden = !open;
+    if(open) header.classList.add('scrolled'); else onScroll();
+  }
+  toggle.addEventListener('click', function(){ setMenu(toggle.getAttribute('aria-expanded') !== 'true'); });
+  menu.addEventListener('click', function(e){ if(e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && !menu.hidden){ setMenu(false); toggle.focus(); } });
+  window.matchMedia('(min-width: 1101px)').addEventListener('change', function(m){ if(m.matches) setMenu(false); });
+
+  /* reveal on scroll */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window && !reduce){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* clips: play only while on screen; poster only under reduced motion */
+  document.querySelectorAll('[data-yt]').forEach(function(f){
+    f.querySelector('.yt-play').addEventListener('click', function(){
+      var i = document.createElement('iframe');
+      i.src = 'https://www.youtube-nocookie.com/embed/' + f.dataset.yt + '?autoplay=1&rel=0&modestbranding=1';
+      i.title = 'VentureHub360: AI agents for every business';
+      i.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      i.allowFullscreen = true;
+      f.replaceChildren(i);
+      i.focus();
+    });
+  });
+  var clips = document.querySelectorAll('video.clip');
+  if(reduce){
+    clips.forEach(function(v){ v.removeAttribute('autoplay'); v.pause(); v.load(); });
+  } else if('IntersectionObserver' in window){
+    var vo = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        var v = en.target;
+        if(en.isIntersecting){ var p = v.play(); if(p && p.catch) p.catch(function(){}); }
+        else v.pause();
+      });
+    }, {threshold:.25});
+    clips.forEach(function(v){ vo.observe(v); });
+  }
+
+  /* video modal */
+  var dlg = document.getElementById('player');
+  var pv = document.getElementById('playerVideo');
+  document.querySelectorAll('[data-open-player]').forEach(function(b){
+    b.addEventListener('click', function(){
+      if(!pv.getAttribute('src')) pv.setAttribute('src', 'assets/spa_video.mp4');
+      if(dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+      var p = pv.play(); if(p && p.catch) p.catch(function(){});
+    });
+  });
+  function closePlayer(){ pv.pause(); if(dlg.open) dlg.close(); }
+  dlg.querySelector('[data-close-player]').addEventListener('click', closePlayer);
+  dlg.addEventListener('click', function(e){ if(e.target === dlg) closePlayer(); });
+  dlg.addEventListener('close', function(){ pv.pause(); });
+
+  /* connector lines in the team diagram */
+  function center(el, box){
+    var r = el.getBoundingClientRect();
+    return {x: r.left - box.left + r.width/2, y: r.top - box.top + r.height/2};
+  }
+  function draw(c){
+    var svg = c.querySelector(':scope > svg.links');
+    var box = c.getBoundingClientRect();
+    svg.setAttribute('viewBox', '0 0 ' + box.width + ' ' + box.height);
+    var hub = c.querySelector('[data-node="' + c.dataset.hub + '"]');
+    var a = center(hub.querySelector('.orb') || hub, box);
+    var out = '', i = 0;
+    c.querySelectorAll('[data-node]').forEach(function(n){
+      if(n === hub) return;
+      var b = center(n, box);
+      var d = 'M' + b.x.toFixed(1) + ' ' + b.y.toFixed(1) + ' L' + a.x.toFixed(1) + ' ' + a.y.toFixed(1);
+      var kind = n.dataset.line || '';
+      out += '<path class="ln ' + kind + '" d="' + d + '"/>';
+      if(c.hasAttribute('data-pulse') && !reduce && kind !== 'dashed'){
+        out += '<circle class="pulse" r="3"><animateMotion dur="' + (2.2 + (i % 3) * .4).toFixed(1) + 's" begin="' + (i * .35).toFixed(2) + 's" repeatCount="indefinite" path="' + d + '"/></circle>';
+      }
+      i++;
+    });
+    svg.innerHTML = out;
+  }
+  var maps = document.querySelectorAll('.connect');
+  function drawAll(){ maps.forEach(draw); }
+  drawAll();
+  if('ResizeObserver' in window){
+    var ro = new ResizeObserver(function(entries){ entries.forEach(function(e){ draw(e.target); }); });
+    maps.forEach(function(m){ ro.observe(m); });
+  } else {
+    window.addEventListener('resize', drawAll);
+  }
+  if(document.fonts && document.fonts.ready) document.fonts.ready.then(drawAll);
+  window.addEventListener('load', drawAll);
+})();
+</script>
+</body>
+</html>
